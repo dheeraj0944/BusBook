@@ -1,0 +1,192 @@
+:root {
+    --pd-bg: #eef4ff;
+    --pd-bg-soft: #f8fbff;
+    --pd-surface: #ffffff;
+    --pd-surface-2: #f7faff;
+    --pd-border: #dbe5f4;
+    --pd-text: #0f172a;
+    --pd-text-muted: #475569;
+    --pd-primary: #2563eb;
+    --pd-primary-2: #1d4ed8;
+    --pd-secondary: #7c3aed;
+    --pd-accent: #f97316;
+    --pd-success: #16a34a;
+    --pd-danger: #dc2626;
+    --pd-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+    --pd-shadow-lg: 0 16px 38px rgba(15, 23, 42, 0.13);
+
+    /* Map common page variables */
+    --bg: var(--pd-bg);
+    --card-bg: var(--pd-surface);
+    --dark: #0f172a;
+    --darker: #1e293b;
+    --border: var(--pd-border);
+    --text: var(--pd-text);
+    --text-light: var(--pd-text-muted);
+    --shadow: var(--pd-shadow);
+    --primary: var(--pd-primary);
+    --primary-dark: var(--pd-primary-2);
+    --secondary: var(--pd-secondary);
+    --accent: var(--pd-accent);
+}
+
+html, body {
+    background:
+        radial-gradient(circle at 10% 8%, #dbeafe 0%, transparent 32%),
+        radial-gradient(circle at 88% 4%, #ede9fe 0%, transparent 30%),
+        linear-gradient(180deg, #f8fbff 0%, var(--pd-bg) 45%, #f4f7ff 100%) fixed !important;
+    color: var(--pd-text) !important;
+}
+
+body, body * {
+    color: inherit;
+}
+
+/* Generic cards/containers across pages */
+.search-card,
+.route-card,
+.bus-card,
+.filter-panel,
+.bus-info-card,
+.seat-map-card,
+.summary-card,
+.container > div,
+.main-layout > div,
+.no-results,
+.alert,
+form,
+table,
+.card,
+.form-card,
+.table-card,
+.operator-card,
+.trust-card,
+.faq-wrap {
+    background: linear-gradient(180deg, #ffffff, #f8fbff) !important;
+    color: var(--pd-text) !important;
+    border: 1px solid var(--pd-border) !important;
+    box-shadow: var(--pd-shadow) !important;
+}
+
+/* Keep homepage offer/feature sections visually intact */
+.offer-card.purple {
+    background: linear-gradient(135deg, #2563eb, #7c3aed) !important;
+    border: none !important;
+}
+
+.offer-card.pink {
+    background: linear-gradient(135deg, #f97316, #db2777) !important;
+    border: none !important;
+}
+
+.features-section .feature-card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar, nav {
+    background: rgba(15, 23, 42, 0.94) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+}
+
+.footer {
+    background: linear-gradient(135deg, #0f172a, #1e293b) !important;
+    color: rgba(255,255,255,0.75) !important;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+input, select, textarea {
+    background: var(--pd-bg-soft) !important;
+    color: var(--pd-text) !important;
+    border: 1px solid var(--pd-border) !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #64748b !important;
+}
+
+button,
+.btn-search,
+.btn-book-now,
+.btn-modify,
+.btn-login-book,
+.btn-proceed,
+.btn-nav-primary,
+.btn-primary,
+.btn,
+[class*="btn-"] {
+    background: linear-gradient(135deg, var(--pd-primary), var(--pd-primary-2)) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(37,99,235,0.35) !important;
+    box-shadow: 0 8px 22px rgba(37,99,235,0.28);
+}
+
+.btn-outline, .btn-nav-outline {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255,255,255,0.35) !important;
+    box-shadow: none !important;
+}
+
+button:hover, [class*="btn-"]:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+a {
+    color: #1d4ed8;
+}
+
+a:hover {
+    color: #1e40af;
+}
+
+th, td {
+    border-color: #dbe5f4 !important;
+    color: var(--pd-text) !important;
+}
+
+thead th {
+    background: #eaf1ff !important;
+}
+
+.time-label, .fare-per, .results-count, .label, .s-label, .section-subtitle,
+.text-light, .muted, .subtitle, .info, .bus-number, .profile-detail {
+    color: var(--pd-text-muted) !important;
+}
+
+.results-count strong, .fare-amount, .route-cities, .route-price, .city-name, .bus-name, .time-value {
+    color: var(--pd-text) !important;
+}
+
+.alert-success {
+    background: #ecfdf3 !important;
+    border-left: 4px solid var(--pd-success) !important;
+    color: #065f46 !important;
+}
+
+.alert-error, .alert-danger {
+    background: #fef2f2 !important;
+    border-left: 4px solid var(--pd-danger) !important;
+    color: #991b1b !important;
+}
+
+.seat {
+    border-color: #34d399 !important;
+    background: #dcfce7 !important;
+    color: #166534 !important;
+}
+
+.seat.booked {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+    border-color: #fca5a5 !important;
+}
+
+.seat.selected {
+    background: #2563eb !important;
+    border-color: #1d4ed8 !important;
+    color: #fff !important;
+}
